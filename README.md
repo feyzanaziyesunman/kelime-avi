@@ -14,6 +14,7 @@ Ek bir dış kütüphane gerektirmez (Python standart kütüphanesindeki `tkinte
 
 ```bash
 python kelime_avi.py
+```
 
 ## Yapay Zeka Kullanımı
 
