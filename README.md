@@ -14,8 +14,8 @@ Ek bir dış kütüphane gerektirmez (Python standart kütüphanesindeki `tkinte
 
 ```bash
 python kelime_avi.py
+
 ## Yapay Zeka Kullanımı
 
-Bu projenin geliştirme sürecinde yapay zeka araçlarından yalnızca destek amaçlı yararlanılmıştır. Yapay zeka; alternatif yaklaşımlar değerlendirme, kodun belirli kısımlarını gözden geçirme/hata ayıklama ve dokümantasyon metinlerini düzenleme aşamalarında yardımcı olmuştur.
-
-Oyunun temel kurgusu, kuralların uygulanması, test süreçleri ve son haline getirilmesi tarafımdan gerçekleştirilmiştir.
+* **Destek Alanları:** Alternatif yaklaşımları değerlendirme, kodun belirli bölümlerini inceleme/hata ayıklama ve dokümantasyon metinlerini düzenleme aşamalarında yapay zeka destek araçlarından yararlanılmıştır.
+* **Sorumluluk ve Kontrol:** Oyunun temel kurgusu, kuralların uygulanması, test süreçleri ve son haline getirilmesi tarafımdan gerçekleştirilmiştir.
